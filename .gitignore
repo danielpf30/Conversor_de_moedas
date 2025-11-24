@@ -1,0 +1,22 @@
+# Sistema Operacional
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Node.js (se usar no futuro)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Arquivos de compilação (se usar)
+dist/
+build/
+
+# Ambiente local
+.env
+.env.local

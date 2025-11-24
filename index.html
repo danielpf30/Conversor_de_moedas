@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conversor de Moedas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="converter-container">
+    <h1>Conversor de Moedas</h1>
+
+    <div class="input-group">
+      <label for="valor">Valor</label>
+      <input type="number" id="valor" placeholder="Digite o valor">
+    </div>
+
+    <div class="input-group">
+      <label for="MoedaOrigem">De</label>
+      <select id="MoedaOrigem">
+        <option value="BRL">BRL - Real</option>
+        <option value="USD">USD - Dólar</option>
+        <option value="EUR">EUR - Euro</option>
+      </select>
+    </div>
+
+      <div class="input-group">
+      <label for="MoedaDestino">Para</label>
+      <select id="MoedaDestino">
+        <option value="USD">USD - Dólar</option>
+        <option value="BRL">BRL - Real</option>
+        <option value="EUR">EUR - Euro</option>
+      </select>
+    </div>
+
+
+    <div class="input-group">
+      <label for="resultado">Resultado</label>
+      <input type="text" id="resultado" disabled>
+    </div>
+
+    <button class="btn-converter"> Converter Moeda</button>
+
+    <div class="resultado-final">
+      <span class="taxa-span"></span>
+    </div>
+
+    <p class="info"> Taxas atualizadas em tempo real</p>
+  </div>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
